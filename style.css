@@ -524,7 +524,7 @@ section { padding: 80px 0; }
     .timeline-year { grid-column: 2; }
     .timeline-marker { grid-column: 1; width: 60px; }
     .timeline-card { grid-column: 1 / -1; max-width: none; margin-bottom: 1.25rem; }
-    .timeline-card p { text-align: left; }
+    .timeline-card p { -webkit-hyphens: auto; hyphens: auto; }
     .timeline-logo { max-height: 48px; }
 
     .publication-card { grid-template-columns: 1fr; }
@@ -584,5 +584,5 @@ html { scroll-behavior: smooth; }
 .profile-tagline { white-space: normal; }
 @media (max-width: 768px) {
     .profile-image-container { align-self: center; }
-    .profile-description { text-align: left; }
+    .profile-description { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
 }
